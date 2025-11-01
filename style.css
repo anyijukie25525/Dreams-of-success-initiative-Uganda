@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+.hero{
+    width: 80%;
+    height: 80%;
+    min-height: 100vh;
+    background: url("Dreamslogo2.JPG");
+    background-position: center;
+    background-size : 50% 100%;
+    background-repeat: 40px;
+    margin: auto;
+    padding: 10px 10%;
+    overflow: hidden;
+}   
+nav{
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 140px;
+}   
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #6307f7;
+    font-weight: 500;
+    font-size: 20px;
+    transition: 0.3s;
+} 
+.photo-btn{
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(3, 3, 3);
+    margin-right: 10px;
+    display: table-caption;
+    background-image: linear-gradient(45deg, #0be9d6, #c430d7);
+    border-radius: 40px;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-left: auto;
+    transition: 0.5s;
+} 
+.video-btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 30px;
+    color: rgb(180, 191, 240);
+    background-image: linear-gradient(45deg, #df4881, #c430d7 );
+    font-size: 20px;
+    border-radius: 40px;
+    border-top-right-radius: 0;
+    transform-style: preserve-3d;
+    
+} 
+.content{
+    margin-top: 2%;
+    margin-left: 2%;
+    margin-right: 5%;
+    max-width: 500px;
+}   
+.content h1{
+    font-size: 70px;
+    color: #6307f7;
+    animation-delay: 0.5s;
+}
+.content p{
+    font-size: 20px;
+    color: #000000;
+    margin: 20px 0;
+    line-height: 1.2;
+    animation-delay: 1s;
+    
+}  
+.content br{
+    animation-delay: 1.5s;
+}
+.vision-btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+    color: #fff;
+    background-image: linear-gradient(45deg, #df4881, #c430d7);
+    font-size: 14px;
+    border-radius: 30px;
+    border-top-right-radius: 0; 
+    transform-style: preserve-3d;
+    
+}
+.vision-btn.anim{
+    animation-delay: 1.5s;
+}
+.mission-btn{
+    display: inline-block;
+    
+    padding: 14px 40px;
+    color: #fff;
+    background-image: linear-gradient(45deg, #0be9d6, #c430d7);
+    font-size: 14px;
+    border-radius: 30px;
+    border-top-right-radius: 0; 
+    margin-left: 20px;
+
+}  
+.mission-btn.anim{
+    animation-delay: 2s;
+} 
+.video-btn:hover{
+    border-top-right-radius: 30px;
+}
+.photo-btn:hover{
+    border-top-right-radius: 30px;
+}
+.vision-btn:hover{
+    border-top-right-radius: 30px;
+}
+.mission-btn:hover{
+    border-top-right-radius: 30px;
+}
+.feature-img{
+    position: absolute;
+    right: 10%;
+    bottom: 0;
+    top: 200px;
+    width: 420px;
+    height: 350px;
+    border-color: #c430d7;
+    border-width: 10px;
+    box-shadow: #6307f7 10px 20px 40px;
+    
+}   
+.feature-img.anim{
+    animation-delay: 2.5s;
+}
+.anim{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveUp 1s linear forwards;
+}
+@keyframes moveUp{
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
